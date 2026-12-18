@@ -1,0 +1,14 @@
+# Only reviewed sources and documentation are included in this repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Eva/
+!/Eva/cinema_layout.py
+!/Eva/test_cinema_layout.py
+!/Eva/cue_emotion.py
+!/Eva/test_cue_emotion.py
+!/Eva/wardrobe.py
+!/Eva/test_wardrobe.py
+!/Eva/night-engine.js
+!/Eva/night-check.cjs
